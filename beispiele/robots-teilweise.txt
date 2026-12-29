@@ -1,0 +1,6 @@
+# RepertwaveBot darf die Website lesen, aber nicht den Shop und nicht die Karriere-Seiten.
+# Und er soll 10 Sekunden zwischen zwei Abrufen warten.
+User-agent: RepertwaveBot
+Disallow: /shop/
+Disallow: /karriere/
+Crawl-delay: 10

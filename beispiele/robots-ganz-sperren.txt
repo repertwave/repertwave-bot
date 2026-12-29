@@ -1,0 +1,3 @@
+# Nur RepertwaveBot aussperren, alle anderen Crawler bleiben erlaubt.
+User-agent: RepertwaveBot
+Disallow: /
